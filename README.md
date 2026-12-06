@@ -66,6 +66,8 @@ For the complete help text:
 python gerber_to_layer_v2.py --help
 ```
 
+Default Gerber settings can be : 2.4 Leading Abs mm with G75,Step&Repeat,Convert Polygon on RS-274-X
+
 ## Limitations
 
 This parser is not a complete interpreter for every aperture macro, complex polarity, or Gerber command. STL is based on the union of filled geometry and Shapely triangulation. Before production use, inspect the output in a viewer and check the mesh with a mesh-inspection tool. The PNG is for preview and should not be used as an independent dimensional reference.
